@@ -1,0 +1,119 @@
+.card-animado {
+    background: linear-gradient(145deg, #1a1f26 0%, #21262d 100%);
+    border: 1px solid #30363d;
+    border-radius: 16px;
+    padding: 0;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.card-animado.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-animado:hover {
+    transform: translateY(-8px);
+    border-color: #58a6ff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 30px rgba(88, 166, 255, 0.1);
+}
+
+.card-imagen-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-animado img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card-animado:hover img {
+    transform: scale(1.08);
+}
+
+.card-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(135deg, #1f6feb 0%, #388bfd 100%);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(31, 111, 235, 0.4);
+}
+
+.card-animado h3 {
+    color: #f0f6fc;
+    font-size: 1.2rem;
+    margin: 18px 15px 8px;
+    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+}
+
+.card-id {
+    color: #6e7681;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 15px 18px;
+}
+
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-ver {
+    background: linear-gradient(135deg, #1f6feb 0%, #388bfd 100%);
+}
+
+.btn-ver:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(31, 111, 235, 0.4);
+}
+
+.btn-editar {
+    background: linear-gradient(135deg, #30363d 0%, #21262d 100%);
+}
+
+.btn-editar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn-eliminar {
+    background: linear-gradient(135deg, #da3633 0%, #f85149 100%);
+}
+
+.btn-eliminar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(218, 54, 51, 0.4);
+}
+
+@media (max-width: 480px) {
+    .card-animado img {
+        height: 160px;
+    }
+}

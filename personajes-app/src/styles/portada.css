@@ -1,0 +1,122 @@
+.portada {
+    height: 60vh;
+    min-height: 400px;
+    background: url("../assets/suitsportada.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.portada::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(13, 17, 23, 0.7) 0%,
+        rgba(13, 17, 23, 0.5) 50%,
+        rgba(13, 17, 23, 0.9) 100%
+    );
+}
+
+.portada-overlay {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 40px;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.portada-content {
+    animation: slideUp 0.8s ease-out 0.3s both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.portada-titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 12px;
+    margin-bottom: 15px;
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.5);
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.5), 0 0 20px rgba(88, 166, 255, 0.2);
+    }
+    to {
+        text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.5), 0 0 40px rgba(88, 166, 255, 0.4);
+    }
+}
+
+.portada-subtitulo {
+    font-size: 1.3rem;
+    color: #c9d1d9;
+    letter-spacing: 4px;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+.portada-linea {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #58a6ff, transparent);
+    margin: 0 auto;
+    animation: expandLine 1.5s ease-out 0.8s both;
+}
+
+@keyframes expandLine {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+    to {
+        width: 80px;
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .portada-titulo {
+        font-size: 2.5rem;
+        letter-spacing: 6px;
+    }
+
+    .portada-subtitulo {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+
+    .portada {
+        height: 50vh;
+        min-height: 350px;
+    }
+}
